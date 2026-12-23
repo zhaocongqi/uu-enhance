@@ -53,7 +53,7 @@ GitHub 仓库地址也在这里（`UURE_GITHUB` / `UURE_GITHUB_W`），安装器
 
 ## 安装器更新检查
 
-安装器启动时在后台线程用 WinHTTP 请求 `https://api.github.com/repos/MiaM1ku/uu-enhance/releases/latest`，从返回的 JSON 里取 `tag_name` 字段，去掉 `v` 前缀后和内嵌的 `UURE_VERSION` 比较。如果 Release 版本更新，在底部链接栏显示"新版本 vX.Y.Z 可用"并指向 Release 页面。请求失败（没网、API 限流、仓库不存在）静默忽略。
+安装器启动时在后台线程用 WinHTTP 请求 `https://api.github.com/repos/zhaocongqi/uu-enhance/releases/latest`，从返回的 JSON 里取 `tag_name` 字段，去掉 `v` 前缀后和内嵌的 `UURE_VERSION` 比较。如果 Release 版本更新，在底部链接栏显示"新版本 vX.Y.Z 可用"并指向 Release 页面。请求失败（没网、API 限流、仓库不存在）静默忽略。
 
 所以**发了 Release 就等于推送了更新通知**，不需要额外的更新服务器。
 

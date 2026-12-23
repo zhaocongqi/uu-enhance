@@ -4,9 +4,11 @@
 
 > **仅供学习与研究用途**：本项目为个人逆向研究项目，与网易无任何关联，未获官方授权。请勿用于商业用途、二次分发牟利或违反服务条款的场景。
 
-[![Release](https://img.shields.io/github/v/release/MiaM1ku/uu-enhance?style=flat-square&labelColor=24292F&color=3B434E)](https://github.com/MiaM1ku/uu-enhance/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/MiaM1ku/uu-enhance/total?style=flat-square&labelColor=24292F&color=3B434E)](https://github.com/MiaM1ku/uu-enhance/releases)
-[![Build](https://img.shields.io/github/actions/workflow/status/MiaM1ku/uu-enhance/release.yml?style=flat-square&labelColor=24292F&color=3B434E)](https://github.com/MiaM1ku/uu-enhance/actions/workflows/release.yml)
+> **本分支的改动**：基于上游 [MiaM1ku/uu-enhance](https://github.com/MiaM1ku/uu-enhance) 的 v1.5.5，移除了 GameViewer 启动时的提示弹窗；版本号与安装器的更新检查已指向本仓库（`zhaocongqi/uu-enhance`）。
+
+[![Release](https://img.shields.io/github/v/release/zhaocongqi/uu-enhance?style=flat-square&labelColor=24292F&color=3B434E)](https://github.com/zhaocongqi/uu-enhance/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/zhaocongqi/uu-enhance/total?style=flat-square&labelColor=24292F&color=3B434E)](https://github.com/zhaocongqi/uu-enhance/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/zhaocongqi/uu-enhance/release.yml?style=flat-square&labelColor=24292F&color=3B434E)](https://github.com/zhaocongqi/uu-enhance/actions/workflows/release.yml)
 [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-%E7%A4%BE%E5%8C%BA-3B434E?style=flat-square&labelColor=24292F)](https://linux.do)
 
 ## 功能说明
@@ -54,13 +56,13 @@
 
 ### 方式一：一键安装器（推荐）
 
-1. 前往 [Releases](https://github.com/MiaM1ku/uu-enhance/releases) 下载最新版本的 `uu-enhance-installer-<版本>.exe`。
+1. 前往 [Releases](https://github.com/zhaocongqi/uu-enhance/releases) 下载最新版本的 `uu-enhance-installer-<版本>.exe`。
 2. 双击运行安装器，程序会自动定位 GameViewer 安装目录并执行安装或卸载。
 3. 若 `version.dll` 正在被进程占用，安装器会列出占用进程并提供一键关闭与重启选项。
 
 ### 方式二：手动安装
 
-1. 从 [Releases](https://github.com/MiaM1ku/uu-enhance/releases) 下载 `version.dll`。
+1. 从 [Releases](https://github.com/zhaocongqi/uu-enhance/releases) 下载 `version.dll`。
 2. 将 `version.dll` 放入 GameViewer 安装目录下的 `bin\` 文件夹（与 `GameViewer.exe` 同级）。
 3. 卸载时退出 GameViewer 并删除该 `version.dll` 即可。
 
@@ -126,7 +128,7 @@ cmake --build build --config Release
 
 ## 反馈与交流
 
-- 提交新版本适配需求或问题排查，请在 [Issues](https://github.com/MiaM1ku/uu-enhance/issues) 中附上 GameViewer 版本号（可在 `GameViewer.exe` 的「文件属性 → 详细信息」查看）以及 `C:\ProgramData\uu-enhance\uu-enhance.log` 中的相关日志片段。
+- 提交新版本适配需求或问题排查，请在 [Issues](https://github.com/zhaocongqi/uu-enhance/issues) 中附上 GameViewer 版本号（可在 `GameViewer.exe` 的「文件属性 → 详细信息」查看）以及 `C:\ProgramData\uu-enhance\uu-enhance.log` 中的相关日志片段。
 - 欢迎在 [LINUX DO](https://linux.do) 社区交流使用体验与技术细节。
 
 ## License

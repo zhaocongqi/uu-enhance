@@ -292,7 +292,7 @@ static DWORD WINAPI checkUpdateThread(LPVOID param) {
     if (!con) { WinHttpCloseHandle(ses); return fail(); }
 
     HINTERNET req = WinHttpOpenRequest(con, L"GET",
-        L"/repos/MiaM1ku/uu-enhance/releases/latest",
+        L"/repos/zhaocongqi/uu-enhance/releases/latest",
         nullptr, WINHTTP_NO_REFERER, WINHTTP_DEFAULT_ACCEPT_TYPES,
         WINHTTP_FLAG_SECURE);
     if (!req) { WinHttpCloseHandle(con); WinHttpCloseHandle(ses); return fail(); }
