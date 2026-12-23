@@ -2,9 +2,6 @@ package io.github.miam1ku.uuunlocker;
 
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
-import android.os.Handler;
-import android.os.Looper;
-import android.widget.Toast;
 
 import java.lang.reflect.Method;
 import java.util.List;
@@ -30,7 +27,6 @@ final class Engine {
         if (!STARTED.compareAndSet(false, true)) {
             return;
         }
-        StartupNotice.install(mod);
         Thread t = new Thread(() -> {
             try {
                 run(mod, cl, ai);
@@ -86,7 +82,6 @@ final class Engine {
 
         if (ctx != null) {
             Cache.save(ctx, versionCode, roles);
-            toast(ctx, "UU远程会员已解锁（2099-12-31）");
         } else {
             // Application 还没创建：等它出现后再写缓存（首次启动免扫描的关键）
             final Roles toSave = roles;
@@ -94,7 +89,6 @@ final class Engine {
                 Context late = waitApplication(20000L);
                 if (late != null) {
                     Cache.save(late, versionCode, toSave);
-                    toast(late, "UU远程会员已解锁（2099-12-31）");
                 }
             }, "uu-unlock-cache");
             saver.setDaemon(true);
@@ -159,19 +153,4 @@ final class Engine {
         return null;
     }
 
-    private static void toast(Context ctx, String text) {
-        final Context context = ctx;
-        if (context == null) {
-            return;
-        }
-        try {
-            new Handler(Looper.getMainLooper()).post(() -> {
-                try {
-                    Toast.makeText(context, text, Toast.LENGTH_SHORT).show();
-                } catch (Throwable ignored) {
-                }
-            });
-        } catch (Throwable ignored) {
-        }
-    }
 }
